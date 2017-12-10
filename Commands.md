@@ -43,7 +43,7 @@ Command|Elements Popped|Description|
 `@` | `a` | Pop and push the element at index **a** in the stack (0-indexed)
 `B` | `a,b` | Base Conversion. push `base(a, b)`
 `C` | `a` | Convert from binary to integer. Push `int(a, 2)`
-`D` | `a` | Duplicate. Push a, a
+`D` | `a` | Duplicate. Push `a, a`
 `F` | `a` | `for N in range(0, a) { }: F(commands)} / N = variable`
 `G` | `a` | `for N in range(1, a) { }: F(commands)} / N = variable`
 `H` | `a` | Convert from hexadecimal to integer. Push `int(a, 16)`

@@ -81,7 +81,7 @@ Command|Elements Popped|Description|
 `u` | `a` | Uppercase. Push `upper_case(a)`;
 `v` | `a` | Range loop - `for y in a` (y = string, N = index)
 `x` | `a` | Push `a, 2a`
-`z` | `a` | Inverse.Push `1 / a`
+`z` | `a` | Inverse. Push `1 / a`
 `}` | - | Close a single if statement, loop, etc.
 `]` | - | Close all loops and if statements
 `{` | `a` | Sort. Push `sorted a`

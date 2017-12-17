@@ -54,7 +54,7 @@ Command|Elements Popped|Description|
 `L` | `a` | Inclusive range. Push `[1 .. a]`
 `O` | `a` | Push total sum of **a** if **a** is list, else total sum of stack
 `P` | `a` | Push total product of **a** if **a** is list, else total product of stack
-`Q` | `a,b` | Equal? Push `a == b` (bool)
+`Q` | `a,b` | Equals? Push `a == b` (bool)
 `R` | `a` | Push **a** reversed
 `S` | `a` | Push all chars **a** separately onto the stack
 `U` | `a` | Assign **X** to **a**

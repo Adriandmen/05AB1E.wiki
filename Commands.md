@@ -30,7 +30,7 @@ Command|Elements Popped|Description|
 `#` | `a` | Break if the top of the stack is truthy (used in infinite loops)
 `#` | `a` | If **a** contains spaces, split by spaces.
 `%` | `a,b` | Modulo. Push `(a % b)`
-`&` | `a,b` | Logical AND. push **a** AND **b**
+`&` | `a,b` | Bitwise AND. push **a** AND **b**
 `(` | `a` | Negative. Push **-a**
 `*` | `a,b` | Multiplication. Push `(a * b)`
 `+` | `a,b` | Addition. Push `(a + b)`

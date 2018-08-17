@@ -11,6 +11,10 @@
 | `Å7` | `a` | Produces a list of 7's with length **a** |
 | `Å8` | `a` | Produces a list of 8's with length **a** |
 | `Å9` | `a` | Produces a list of 9's with length **a** |
+| `Å\` | `a` | Produces the main diagonal (left) of a matrix **a** |
+| `Å/` | `a` | Produces the anti-diagonal (right) of a matrix **a** |
+| `Å|` | `a` | Produces the columns of a matrix **a** |
+| `ÅΔ` | `a` | Computes the index of the first element of **a** for which `CODE` returns **1**. Usage: `ÅΔ CODE }` |
 | `ÅA` | `a` | Computes the arithmetic mean of **a** |
 | `ÅF` | `a` | Computes a list of all Fibonacci numbers lower or equal to **a** |
 | `ÅG` | `a` | Computes a list of all Lucas numbers lower or equal to **a** |
@@ -21,6 +25,10 @@
 | `Åf` | `a` | Computes the **a**th Fibonacci term |
 | `Åg` | `a` | Computes the **a**th Lucas term |
 | `Åp` | `a` | Produces a list of the first **a** primes |
+| `Ål` | `a` | Produces the lower triangular matrix of **a** |
+| `Åu` | `a` | Produces the upper triangular matrix of **a** |
+| `Åβ` | `a,b` | Push **a** converted from custom base **b** |
+| `Åв` | `a,b` | Push **a** converted to custom base **b** |
 | `Å²` | `a` | Check whether **a** is a square number |
 | `ÅÈ` | `a` | Produces a list of all non-negative even numbers lower or equal to **a** |
 | `ÅÉ` | `a` | Produces a list of all non-negative odd numbers lower or equal to **a** |

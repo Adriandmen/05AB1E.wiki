@@ -1,3 +1,5 @@
+#### Convensions
+
 - If an element is parenthesised (e.g. `(a,)`), then it is optional and needs not to exist on the stack in order for the command to execute. It might have different uses depending on whether the argument is present or not, but that is clarified for each command which acts like this.
 
 - If a command is marked with *(Get **x**)*, then the command is executed without popping **x** from the stack.

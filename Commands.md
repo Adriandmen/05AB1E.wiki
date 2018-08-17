@@ -113,6 +113,7 @@ Command|Elements Popped|Description|
 `†` | `a,b` | Push **a** with **b** filtered to the front
 `‡` | `a,b,c` | Transliterate. Push `a.transliterate(b -> c)`
 `ˆ` | `a` | Add to global array
+`ι` | `(a),b` | Uninterleave. Push `[a[0::b], a[1::b], ..., a[(b - 1)::b]]`
 `‰` | `a,b` | Divmod. Pair the integer part and the remainder of the division of **a** and **b**. Push `a divmod b`
 `Š` | `a,b,c` | Triple swap. Push `c, a, b`
 `Œ` | `a` | Sublists / Substrings. Push `substrings(a)`

@@ -21,7 +21,7 @@ Command|Elements Popped|Description|
 `и` | `a,b` | Repeat list **a** **b** times (n-repeat)
 `θ` | `a` | Last element. Push `a[-1]`
 `в` | `a,b` | Convert **a** to base **b** (arbitrary)
-`м` | `a,b` | Remove the elements that also occur in **b** from **a** (vectorizes)
+`м` | `a,b` | Remove the elements that also occur in **b** from **a** (vectorizes) 
 `н` | `a` | First element. Push `a[0]`
 `Θ` | `a` | 05AB1E truthified **a** (a == 1)
 `Σ` | `a` | Sort **a** by the result of `CODE`. Usage: `Σ CODE }`
@@ -29,7 +29,7 @@ Command|Elements Popped|Description|
 `≠` | `a` | 05AB1E falsified **a** (a != 1)
 `∊` | `a` | Vertically mirror **a**
 `∍` | `a,b` | Extend / shorten **a** to length **b**
-`∞` | `a` | Infinite list of positive integers ([1, 2, …, ∞])
+`∞` | `a` | Infinite list of positive integers (`[1, 2, …, ∞]`)
 `!` | `a,` | Factorial of **a**
 `#` | `a` | Break if the top of the stack is truthy (used in infinite loops)
 `#` | `a` | If **a** contains spaces, split by spaces.

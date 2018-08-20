@@ -379,6 +379,6 @@ Command|Description|
 `žU` | Push `zxcvbnm`
 `žV` | Push `["qwertyuiop", "asdfghjkl", "zxcvbnm"]`
 `žW` | Push `qwertyuiopasdfghjklzxcvbnm`
-`žX` | Push "http://"
+`žX` | Push `"http://"`
 `žY` | Push `"https://"`
 `žZ` | Push `"http://www."`

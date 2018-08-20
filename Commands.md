@@ -124,7 +124,7 @@ Command|Elements Popped|Description|
 `—` | `a` | If the top of the stack is **1**, print the current element (`if 1, print y`, used in loops)
 `˜` | `a` | Deep flatten **a**
 `™` | `a` | Title capitalisation. Push `title_cased(a)`
-`š` | `a` | Swap capitalisation. Push `switch_cased(a)`
+`š` | `a` | Prepend **b** to **a** as a list.
 `›` | `a,b` | Greater than. push `a > b`
 `‹` | `a,b` | Less than. Push `a < b`
 `œ` | `a` | Permutations. Push `permutations(a)`
@@ -138,7 +138,7 @@ Command|Elements Popped|Description|
 `¦` | `a` | Tail (remove the first element). Push `a[1:]`
 `§` | `a` | Cast to string. Push `str(a)`
 `¨` | `a` | Pop, remove the last element of **a**. Push `a[0:-1]`
-`ª` | `a` | Sentence capitalisation. Push `sentence_cased(a)`
+`ª` | `a,b` | Append **b** to **a** as a list
 `«` | `a,b` | Merge / Concatenate. Push `merged(a,b)` if both are lists, else push `concatenated(a, b)`
 `λ` | `(a)` | Recursive list generation with base case(s) **a** (**a** defaults to **1**). Usage: `λ<flag?> CODE } --> f(n) = CODE`
 `°` | `a` | Raise **10** to the **a**th power. Push `10 ** a`
@@ -211,6 +211,8 @@ Command|Elements Popped|Description|
 `.D`| `a,b` | Push **b** copies of **a** if **b** is an integer, else push **len(b)** copies
 `.E`| `a` | Evaluate. Push `eval(a)` (does not work in safe mode)
 `.g`| - | Length of the stack
+`.i`| `a,b` | Check whether **b** occurs in **a**, used for infinite lists that are guaranteed to be non-decreasing.
+`.I`| `a,b` | **b**th permutation of **a**
 `.k`| `a,b` | Flat index of **b** in **a**
 `.l`| `a` | Is lowercase? Push `is_lower(a)`
 `.L`| `a,b` | Levenshtein distance. Push `levenshtein(a, b)`
@@ -225,13 +227,14 @@ Command|Elements Popped|Description|
 `.S`| `a,b` | Compare. Push **1** if **a > b**, **-1** if **a < b**, **0** if **a** equals **b**
 `.u`| `a` | Is uppercase? Push `is_upper(a)`
 `.V`| `a` | Run as 05AB1E code
-`.w`| `a` | Read all. Push `a.readall()` (requires internet access, doesn't work in safe mode) (returns 0 on error)
+`.w`| `a` | Data read from the URL **a**
 `.W`| `a` | Wait **a** milliseconds
 `.x`| `a,b` | Closest. Push the element in **a** closest to **b** (either absolute difference or string distance)
 `.$`| `a,b` | Drop **b** elements from **a** (`a[b:]`)
 `._`| `a,b` | Rotate **a** **b** units to the left
 `.:`| `a,b,c` | Replace all. Push `a.replace(b, c)`
 `.;`| `a,b,c` | Replace first. Push `a.replace_first(b, c)`
+`.ª`| `a` | Sentence capitalisation. Push `sentence_cased(a)`
 `.¡`| `a` | Split **a** by function result. Usage: `.¡ CODE }`
 `.²`| `a` | Logarithm with base **2**. Push `log_2(a)`
 `.ï`| `a` | Integer? Push `is_int(a)`
@@ -244,8 +247,12 @@ Command|Elements Popped|Description|
 `.½`| `a` | Sine. Push `sin(a)`
 `.¾`| `a` | Cosine. Push `cos(a)`
 `.¼`| `a` | Tangent. Push `tan(a)`
+`.Þ`| `a` | Cycle the last element, yielding an infinite list. 
+`.¢`| `a,b` | Count the occurrences of **b** in **a** without vectorizing.
 `.ι`| `a,b` | Interleave **a** and **b**
+`.š`| `a` | Swap / Switch capitalisation. Push `switch_cased(a)`
 `.Δ`| `a` | Find the first element of **a** that results in **1** when ran through `CODE`. Usage: `.Δ CODE }`
+`.Γ`| `a` | Cumulative fixed-point. Apply `CODE` to the current value until the result no longer changes, collecting all intermediate results. Usage: `.Γ CODE }`
 `.ā`| `a` | Enumerate **a**. Push `enumerated(a)`
 `.À`| - | Rotate stack 1 left
 `.Á`| - | Rotate stack 1 right
@@ -367,3 +374,11 @@ Command|Description|
 `žP` | Push `"bcdfghjklmnpqrstvwxz"`
 `žQ` | Push printable ASCII character set (32-128)
 `žR` | Push `"ABC"`
+`žS` | Push `qwertyuiop`
+`žT` | Push `asdfghjkl`
+`žU` | Push `zxcvbnm`
+`žV` | Push `["qwertyuiop", "asdfghjkl", "zxcvbnm"]`
+`žW` | Push `qwertyuiopasdfghjklzxcvbnm`
+`žX` | Push "http://"
+`žY` | Push `"https://"`
+`žZ` | Push `"http://www."`

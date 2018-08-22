@@ -234,6 +234,7 @@ Command|Elements Popped|Description|
 `._`| `a,b` | Rotate **a** **b** units to the left
 `.:`| `a,b,c` | Replace all. Push `a.replace(b, c)`
 `.;`| `a,b,c` | Replace first. Push `a.replace_first(b, c)`
+`.±`| `a` | Sign. Push **-1** if **a < 0**, **1** if **a > 0**, **0** otherwise.
 `.ª`| `a` | Sentence capitalisation. Push `sentence_cased(a)`
 `.¡`| `a` | Split **a** by function result. Usage: `.¡ CODE }`
 `.²`| `a` | Logarithm with base **2**. Push `log_2(a)`

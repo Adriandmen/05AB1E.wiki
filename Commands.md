@@ -365,7 +365,7 @@ Command|Elements Popped|Description|
 | `ÅU` | `a,b` | Computes the **a**th **b**-gonal number |
 | `Åf` | `a` | Computes the **a**th Fibonacci term |
 | `Åg` | `a` | Computes the **a**th Lucas term |
-| `Åm` | `a` | Median. For lists of integers, push the middle element if the length of the list is odd, the arithmetic mean of the two elements in the center otherwise.
+| `Åm` | `a` | Median. Sorts the list, then returns either the middle element or the average of the middle elements depending on the parity of the length of the list.
 | `Ås` | `a` | Middle. Push the middle element / character of `a`
 | `Åp` | `a` | Produces a list of the first **a** primes |
 | `Ål` | `a` | Produces the lower triangular matrix of **a** |

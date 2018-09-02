@@ -42,7 +42,7 @@ Command|Elements Popped|Description|
 `-` | `a,b` | Subtraction. Push `a - b`
 `/` | `a,b` | Division. Push `a / b`
 `÷` | `a,b` | Integer division. Push `a // b`
-`:` | `a,b,c` | Infinite replacement. Push `a.replace(b, c)
+`:` | `a,b,c` | Infinite replacement. Push `a.replace(b, c)`
 `;` | `a` | Halve. Push `a / 2`
 `<` | `a` | Decrement. Push `a - 1`
 `>` | `a` | Increment. Push `a + 1`

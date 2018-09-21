@@ -11,6 +11,7 @@ Loops are very important to repeat a specific command or a set of commands multi
  - [`F`-loop](#f-loop), ranges from **0** to **n - 1**.
  - [`G`-loop](#g-loop), ranges from **1** to **n - 1**.
  - [`ƒ`-loop](#ƒ-loop), ranges from **0** to **n**.
+ - [`E`-loop](#e-loop), ranges from **1** to **n**.
  - [`[`-loop](#-loop), ranges from **0** to **infinity**. Also known as an infinite loop.
  - [`v`-iterator](#v-iterator), iterates over each element
  - [`µ`-loop](#µ-loop), loops until the counter value equals **n**
@@ -68,6 +69,20 @@ A loop very similar to the `F`-loop, but starts at **1** rather than 0. Ranges f
 | **`<code>`** | An 05AB1E code snippet |
 
 Also a loop very similar to the `F`-loop, but end at **n** rather than n - 1. Ranges from **0** to **n** with `N` as the _index variable_.
+
+------------------
+
+## `E`-loop
+
+- **Arity**: 1 
+- **Syntax**: `<num> E <code> }`
+
+| Parameter | Description |
+| --------- | ----------- |
+| **`<num>`** | An integer or a string representation of an integer |
+| **`<code>`** | An 05AB1E code snippet |
+
+Also a loop very similar to the `F` or `ƒ` loops, but start at **1** and end at **n** instead. Ranges from **1** to **n** with `N` as the _index variable_.
 
 ------------------
 

@@ -53,7 +53,7 @@ Command|Elements Popped|Description|
 `B` | `a,b` | Base Conversion. Push `base(a, b)`
 `C` | `a` | Convert from binary to integer. Push `int(a, 2)`
 `D` | `a` | Duplicate. Push `a, a`
-`E`  | `a` | For-loop in **[0 .. a]**, variable **N** (`for N in range(0, a + 1)`). Usage: `E CODE }`
+`E`  | `a` | For-loop in **[1 .. a]**, variable **N** (`for N in range(1, a + 1)`). Usage: `E CODE }`
 `F` | `a` | For-loop in **[0 .. a)**, variable **N** (`for N in range(0, a)`). Usage: `F CODE }`
 `G` | `a` |  For-loop in **[1 .. a)**, variable **N** (`for N in range(1, a)`). Usage: `G CODE }`
 `ƒ` | `a` | For-loop in **[0 .. a]**, variable **N** (`for N in range(0, a + 1)`). Usage: `ƒ CODE }`

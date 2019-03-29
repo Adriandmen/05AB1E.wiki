@@ -107,7 +107,7 @@ Command|Elements Popped|Description|
 `}` | - | Close a single if statement, loop, etc.
 `]` | - | Close all loops and if statements
 `{` | `a` | Sort **a**. Push `sorted(a)`
-`~` | `a,b` | Logical OR. Push `a or b`
+`~` | `a,b` | Bitwise OR.
 `Λ` | `a,b,c` | Store **a** canvas with `{a: num, b: filler, c: pattern}` (todo: docs)
 `‚` | `a,b` | Pair. Push `[a, b]`
 `†` | `a,b` | Push **a** with **b** filtered to the front
@@ -171,7 +171,7 @@ Command|Elements Popped|Description|
 `×` | `a,b` | Sequence product. Push `a × b` (used for strings)
 `Ø` | `a` | **a**th prime (zero-indexed)
 `Ù` | `a` | Deduplicate. Push uniquified **a**
-`Ú` | `a` | Reverse uniquified **a**
+`Ú` | `a,b` | Trim leading and trailings **b**'s of **a**
 `Û` | `a,b` | Left strip. Push **a** with leading **b**'s trimmed off
 `Ü` | `a,b` | Right strip. Push **a** with trailing **b**'s trimmed off
 `Ý` | `a` | Inclusive 0-based range. Push **[0 .. a]**
@@ -245,9 +245,6 @@ Command|Elements Popped|Description|
 `.ø`| `a,b` | Surround **a** with **b**
 `.«`| `a` | Right Reduce (foldr). Folds a dyadic command between each element in a list from right to left
 `.»`| `a` | Left Reduce (foldl). Folds a dyadic command between each element in a list from right to left with opposite right / left operands
-`.½`| `a` | Sine. Push `sin(a)`
-`.¾`| `a` | Cosine. Push `cos(a)`
-`.¼`| `a` | Tangent. Push `tan(a)`
 `.Þ`| `a` | Cycle the last element, yielding an infinite list. 
 `.¢`| `a,b` | Count the occurrences of **b** in **a** without vectorizing.
 `.ι`| `a,b` | Interleave **a** and **b**
@@ -269,6 +266,7 @@ Command|Elements Popped|Description|
 `.Œ`| `a,b` | Partitions of **a** containing **b** elements. All possible ways to divide **a** into **b** pieces
 `.œ`| `a` | Partiton **a**
 `.£`| `a,b` | Drop **b** elements from the end of **a**. Push `a[:-b]`
+`.µ`| - | Reset the counter variable to 0. `counter_variable = 0`
 `т`  | - | Push 100
 `₁`  | - | Push 256. In a recursive environment, push **a(n - 1)** instead.
 `₂`  | - | Push 26. In a recursive environment, push **a(n - 2)** instead.
@@ -317,9 +315,10 @@ Command|Elements Popped|Description|
 `¶`  | - | Newline character (`\n`)
 `¹`  | - | Push the first item from the input history
 `º`  | - | Mirror.
-`¼`  | - | Increment counter variable. `counter_variable += 1`
+`¼`  | - | Increment the counter variable. `counter_variable += 1`
 `½` | `a,` | if **a** is **1**, then increment the counter variable
 `¾`  | - | Counter variable
+`.¼` | - | Decrement the counter variable. `counter_variable -= 1`
 `Å`  | - | Extended math and list commands
 `Î`  | - | Push 0 and input
 `Ð`  | - | Triplicate top of stack (pop **a**, push **a**, push **a**, push **a**)
@@ -378,6 +377,9 @@ Command|Elements Popped|Description|
 | `Å«` | `a` | Cumulative reduce right. Usage: `Å« CODE }` |
 | `ÅÈ` | `a` | Produces a list of all non-negative even numbers lower or equal to **a** |
 | `ÅÉ` | `a` | Produces a list of all non-negative odd numbers lower or equal to **a** |
+|`Å½`| `a` | Sine. Push `sin(a)`
+|`Å¾`| `a` | Cosine. Push `cos(a)`
+|`Å¼`| `a` | Tangent. Push `tan(a)`
 
 ## `ž` - Commands (Constants)
 

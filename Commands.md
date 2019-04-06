@@ -265,7 +265,7 @@ Command|Elements Popped|Description|
 `.ò`| `a,b` | Round **a** with **b** digits precision (bankers rounding)
 `.Œ`| `a,b` | Partitions of **a** containing **b** elements. All possible ways to divide **a** into **b** pieces
 `.œ`| `a` | Partiton **a**
-`.£`| `a,b` | Drop **b** elements from the end of **a**. Push `a[:-b]`
+`.£`| `a,b` | Last **b** elements  of **a**. Push `a[-b:]`
 `.µ`| - | Reset the counter variable to 0. `counter_variable = 0`
 `т`  | - | Push 100
 `₁`  | - | Push 256. In a recursive environment, push **a(n - 1)** instead.

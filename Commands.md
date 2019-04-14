@@ -230,6 +230,7 @@ Command|Elements Popped|Description|
 `.w`| `a` | Data read from the URL **a**
 `.W`| `a` | Wait **a** milliseconds
 `.x`| `a,b` | Closest. Push the element in **a** closest to **b** (either absolute difference or string distance)
+`.X`| `a` | Convert from integer to roman numeral string.
 `.$`| `a,b` | Drop **b** elements from **a** (`a[b:]`)
 `._`| `a,b` | Rotate **a** **b** units to the left
 `.:`| `a,b,c` | Replace all. Push `a.replace(b, c)`

@@ -226,11 +226,12 @@ Command|Elements Popped|Description|
 `.s`| `a` | Suffixes. Push `suffixes(a)`
 `.S`| `a,b` | Compare. Push **1** if **a > b**, **-1** if **a < b**, **0** if **a** equals **b**
 `.u`| `a` | Is uppercase? Push `is_upper(a)`
+`.v`| `a` | Convert from roman numeral string to integer (reverse of `.X`)
 `.V`| `a` | Run as 05AB1E code
 `.w`| `a` | Data read from the URL **a**
 `.W`| `a` | Wait **a** milliseconds
 `.x`| `a,b` | Closest. Push the element in **a** closest to **b** (either absolute difference or string distance)
-`.X`| `a` | Convert from integer to roman numeral string.
+`.X`| `a` | Convert from integer to roman numeral string
 `.$`| `a,b` | Drop **b** elements from **a** (`a[b:]`)
 `._`| `a,b` | Rotate **a** **b** units to the left
 `.:`| `a,b,c` | Replace all. Push `a.replace(b, c)`

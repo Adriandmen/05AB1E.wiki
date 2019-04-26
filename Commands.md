@@ -81,7 +81,7 @@ Command|Elements Popped|Description|
 <code>`</code> | `a` | Dump. Push all contents of **a** onto the stack
 `a` | `a` | Alphabetic? Push `is_alpha(a)`
 `b` | `a` | Convert **a** to binary
-`c` | `a,b` | Number of combinations. Push `a nCr b`
+`c` | `a,b` | Number of combinations (i.e. the binomial coefficient). Push `a nCr b` (i.e. `a` choose `b`)
 `d` | `a` | **1** if **a** is a non-negative number (`a >= 0`), **0** otherwise 
 `e` | `a,b` | Number of permutations; push `a nPr b`
 `f` | `a` | List of prime factors of **a** without counting multiplicities

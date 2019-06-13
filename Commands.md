@@ -333,6 +333,7 @@ Command|Elements Popped|Description|
 | Command | Elements Popped | Description |
 |:-------:|:---------------:| ----------- |
 | `Å!` | `a` | Produces a list of all factorials lower or equal than `a` |
+| `Å¡` | `a,b` | Split a on truthy indices in b. Example: `[1, 2, 3, 4], [0, 1, 0, 0] -> [[1], [2, 3, 4]]`
 | `Å0` | `a` | Produces a list of 0's with length **a** |
 | `Å1` | `a` | Produces a list of 1's with length **a** |
 | `Å2` | `a` | Produces a list of 2's with length **a** |

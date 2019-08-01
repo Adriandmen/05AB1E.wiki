@@ -353,6 +353,7 @@ Command|Elements Popped|Description|
 | `Å\` | `a` | Produces the main diagonal (left) of a matrix **a** |
 | `Å/` | `a` | Produces the anti-diagonal (right) of a matrix **a** |
 | `Å\|`| `a` | Produces the columns of a matrix **a** |
+| `ÅÏ` | `a,b` | Apply a function to the elements in **a** for which the corresponding element of **b** is truthy (1). Usage: `ÅÏ CODE }` |
 | `ÅΔ` | `a` | Computes the index of the first element of **a** for which `CODE` returns **1**. Usage: `ÅΔ CODE }` |
 | `ÅA` | `a` | Computes the arithmetic mean of **a** |
 | `ÅF` | `a` | Computes a list of all Fibonacci numbers lower or equal to **a** |

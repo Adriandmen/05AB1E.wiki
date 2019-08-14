@@ -441,3 +441,6 @@ Command|Description|
 `žX` | Push `"http://"`
 `žY` | Push `"https://"`
 `žZ` | Push `"http://www."`
+`žÀ` | Push `aeiouAEIOU`
+`žÁ` | Push `aeiouyAEIOUY`
+`žĆ` | Push the 05AB1E codepage.
